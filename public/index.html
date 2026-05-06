@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust Web Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <nav>
+        <div class="logo">RustApp</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Blazing Fast Web with <span class="highlight">Rust</span></h1>
+            <p>Experience the ultimate performance and safety of a web application built using Rust and Axum. Next generation architecture meets modern design.</p>
+            <button id="open-popup" class="primary-btn">Get Started</button>
+        </div>
+    </main>
+
+    <div id="popup-overlay" class="overlay hidden">
+        <div class="popup-box">
+            <button id="close-popup" class="close-btn">&times;</button>
+            <h2>Welcome Aboard!</h2>
+            <p>Join thousands of developers building the future with Rust. Enter your email to receive updates.</p>
+            <form id="subscribe-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="submit-btn">Subscribe</button>
+            </form>
+            <div id="success-message" class="hidden">Thanks for subscribing!</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
